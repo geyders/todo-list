@@ -1,13 +1,17 @@
 let tasks = [];
 
+
 window.onload = () => {
-    tasks = JSON.parse(localStorage.getItem('tasks')) || [];
+    const savedTasks = JSON.parse(localStorage.getItem('tasks')) || [];
+    tasks = savedTasks;
     renderTasks();
 };
+
 
 function saveToStorage() {
     localStorage.setItem('tasks', JSON.stringify(tasks));
 }
+
 
 function addTask() {
     const input = document.getElementById('task-input');
