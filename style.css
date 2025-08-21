@@ -1,0 +1,123 @@
+body {
+    font-family: 'Inter', sans-serif;
+    background: #F9F5F4;
+    margin: 0;
+    padding: 0;
+}
+
+.to-do-wrapper {
+    display: flex;
+    flex-direction: column;
+    max-width: 430px;
+    padding: 56px 22px 26px 22px;
+    gap: 30px;
+}
+
+.to-do-wrapper h1 {
+    font-size: 36px;
+    font-weight: 700;
+    color: #000;
+}
+
+.categories {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.category h3 {
+    color: #D1A28B;
+    font-size: 12px;
+    font-weight: 600;
+    margin: 0 0 8px 0;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    min-height: 50px;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    border-radius: 12px;
+    background: #F3EFEE;
+    cursor: grab;
+}
+
+li.completed {
+    background: #d3d3d3;
+    border-radius: 12px;
+    border: 1px solid rgba(0, 0, 0, 0.10);
+}
+
+li.completed p {
+    color: #888;
+}
+
+li p {
+    margin: 0;
+    font-size: 17px;
+    font-weight: 500;
+    color: #121212;
+    white-space: normal;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    max-width: 314px;
+}
+
+input[type="checkbox"] {
+    appearance: none;
+    width: 24px;
+    height: 24px;
+    border: 2px solid #393433;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+input[type="checkbox"]:checked {
+    opacity: 0.5;
+    background: #393433;
+    background-image: url('checkmark.png');
+    background-size: 10px 10px;
+    background-position: center;
+    background-repeat: no-repeat;
+    border: 1px solid #393433;
+}
+
+.add-block {
+    display: flex;
+    gap: 12px;
+}
+
+.add-block input,
+.add-block select {
+    flex: 1;
+    height: 56px;
+    padding-left: 10px;
+    border-radius: 12px;
+    border: none;
+    background: #F3EFEE;
+    font-size: 16px;
+}
+
+.add-block button {
+    padding: 0 20px;
+    border: none;
+    border-radius: 12px;
+    background: #393433;
+    color: #F9F5F4;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.add-block button:hover {
+    transform: translateY(2px);
+}
